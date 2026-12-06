@@ -1,0 +1,78 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TeamBrief V1 | TikTok Shop</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f8;color:#152b2f;font:16px system-ui,sans-serif}header{background:#122e33;color:#fff;padding:16px max(18px,calc((100% - 1160px)/2));display:flex;align-items:center;justify-content:space-between;gap:14px}b.brand{font-size:23px;letter-spacing:-1px}header small{background:#315157;padding:5px 10px;border-radius:20px;margin-left:7px;white-space:nowrap}main{max-width:1200px;margin:auto;padding:24px 20px 55px}.heading{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}h1{font-size:clamp(30px,5vw,47px);line-height:1.08;margin:7px 0;letter-spacing:-.045em}h2,h3,p{margin:0}p{line-height:1.55}.sub{color:#405b61}.eyebrow{font-weight:750;color:#196f60;letter-spacing:.07em;font-size:13px}button,input,select,textarea{font:inherit}button,select,input,textarea{border:1px solid #bdcdd0;border-radius:9px;background:white;color:#152b2f;padding:9px 12px}button{cursor:pointer;font-weight:650}button:hover,button[aria-pressed=true]{border-color:#168576;background:#e5f6f1}button.primary{background:#136c5e;color:white;border-color:#136c5e}button.primary:hover{background:#0d5247}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #078a76;outline-offset:2px}.nav,.filters,.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:16px 0}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.card{text-align:left;padding:15px;display:grid;gap:5px;min-width:0}.card strong{font-size:32px;line-height:1.1}.card span{font-size:14px}.panel{background:#fff;border:1px solid #d8e3e5;border-radius:14px;padding:15px;margin-top:14px}.roles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}.role{display:grid;grid-template-columns:1fr auto;text-align:left;gap:6px}.role small{grid-column:1/-1;font-weight:400}.bar{grid-column:1/-1;height:5px;background:#e6eef0;border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;background:#29a78e}.table{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:650px}th,td{text-align:left;padding:10px;border-bottom:1px solid #e8eff0}td:first-child button{border:0;padding:3px;background:none;text-align:left;color:#106657}th{white-space:nowrap;color:#405b61;font-size:14px}.tag{display:inline-block;padding:4px 8px;border-radius:20px;background:#ebf1f3;font-size:14px;white-space:nowrap}.good{background:#d9f2e8;color:#065743}.wait{background:#fff1ca;color:#6a4a0c}.late{background:#ffe2e1;color:#8b2828}.notice{background:#e5f5f0;border-radius:10px;padding:10px 12px;margin-top:15px}dialog{border:1px solid #d8e3e5;border-radius:15px;width:min(600px,calc(100% - 24px));padding:20px;max-height:90vh;overflow:auto}dialog::backdrop{background:#142c3377}label{display:grid;gap:5px;margin-top:12px;font-weight:650}textarea{min-height:76px;resize:vertical}.line{display:flex;justify-content:space-between;align-items:start;gap:12px}.line form{margin:0}.empty{padding:16px;text-align:center}.demo{font-size:14px}.form-data{overflow-wrap:anywhere}.foot{margin-top:20px;font-size:14px}@media(max-width:640px){header{padding:14px;flex-wrap:wrap}.cards{grid-template-columns:repeat(2,1fr)}.roles{grid-template-columns:1fr}main{padding:20px 12px}.filters>*{max-width:100%}}
+</style>
+<header><div><b class="brand">TeamBrief</b><small>V1 · Dữ liệu mẫu</small></div><span>TikTok Shop</span></header>
+<main><div class="heading"><div><div class="eyebrow">VẬN HÀNH TIKTOK SHOP · 07–13/12/2026</div><h1 id="title">Tổng quan cho quản lý</h1><p class="sub" id="subtitle">Ai đang làm gì, đã có kết quả nào và việc nào cần xử lý.</p></div><button id="newTask" class="primary" type="button">Giao việc mẫu</button></div>
+<p class="notice demo">Bản xem thử: số liệu mô phỏng, thay đổi chỉ lưu trên trình duyệt này. Không nhập dữ liệu nhân sự thật.</p>
+<nav class="nav" aria-label="Chế độ xem"><button id="manager" type="button" aria-pressed="true">Góc nhìn quản lý</button><button id="employee" type="button" aria-pressed="false">Góc nhìn nhân sự</button></nav>
+<div id="overview"><section id="cards" class="cards" aria-label="Tóm tắt tiến độ"></section><section class="panel"><h2>Tiến độ theo vai trò</h2><p class="sub">Bấm một vai trò để xem việc và kết quả của từng người.</p><div class="roles" id="roles"></div></section></div>
+<section id="work" class="panel"><h2 id="workTitle">Bảng kế hoạch và kết quả</h2><div class="filters"><select id="role" aria-label="Vai trò"></select><select id="person" aria-label="Người phụ trách"></select><select id="status" aria-label="Trạng thái"></select><button id="clear" type="button">Bỏ lọc</button></div><div class="table"><table><thead><tr><th>Việc cần làm</th><th>Phụ trách</th><th>Hạn</th><th>Trạng thái</th><th>Kết quả</th></tr></thead><tbody id="rows"></tbody></table></div><p class="sub demo" id="count"></p></section>
+<div class="foot"><button id="reset" type="button">Khôi phục dữ liệu mẫu</button></div><p id="feedback" role="status" class="foot"></p></main>
+<dialog id="dialog"><div class="line"><div><h2 id="dtitle"></h2><p id="dmeta" class="sub"></p></div><form method="dialog"><button type="submit" aria-label="Đóng">Đóng</button></form></div><div id="dbody"></div></dialog>
+<script>
+const fields={
+'Content':['Chủ đề','Kịch bản hoặc caption','Ngày dự kiến đăng'],
+'Thiết kế':['Loại ấn phẩm','Phiên bản','Chi tiết cần duyệt'],
+'Quay video':['Số cảnh đã quay','Cảnh cần quay bổ sung'],
+'Editor':['Số video hoàn thành','Chi tiết cần sửa'],
+'Booking KOC':['Số KOC đã liên hệ','Số KOC đã gửi mẫu','Số video KOC đã đăng'],
+'Vận hành Shop':['Mã hoặc tên sản phẩm','Kết quả cập nhật gian hàng'],
+'Quảng cáo':['Chi phí quảng cáo','Số đơn ghi nhận','Nhận xét'],
+'Sales & CSKH':['Số khách được tư vấn','Số đơn xác nhận','Vấn đề cần xử lý'],
+'Kho & đóng gói':['Số đơn đã đóng gói','Số đơn hoàn','Tồn kho cần kiểm']
+};
+const people={'Content':'Lan','Thiết kế':'Minh','Quay video':'Hà','Editor':'Hà','Booking KOC':'An','Vận hành Shop':'Vy','Quảng cáo':'Vy','Sales & CSKH':'Mai','Kho & đóng gói':'Nam'};
+const demoDate='2026-12-09';
+const seed=[
+ ['Content','Kịch bản video pha trà 30 giây','2026-12-08','Chờ duyệt','Đã nộp bản nháp kịch bản'],
+ ['Content','Caption cho video thử vị trà','2026-12-09','Đang làm',''],
+ ['Content','Lên lịch chủ đề tuần tới','2026-12-11','Chưa bắt đầu',''],
+ ['Thiết kế','Ảnh bìa sản phẩm trà Ngọc An','2026-12-08','Đã duyệt','Đã duyệt ảnh bìa V2'],
+ ['Thiết kế','Banner combo quà tặng','2026-12-08','Cần sửa','Cần chỉnh chữ trên điện thoại'],
+ ['Thiết kế','Thumbnail video pha trà','2026-12-10','Đang làm',''],
+ ['Quay video','Quay 6 cảnh cận sản phẩm','2026-12-09','Chờ duyệt','Đã quay 6 cảnh'],
+ ['Editor','Dựng video giới thiệu 30 giây','2026-12-10','Đang làm',''],
+ ['Booking KOC','Lọc và liên hệ nhóm KOC đầu tiên','2026-12-11','Đang làm',''],
+ ['Vận hành Shop','Rà ảnh và mô tả sản phẩm chính','2026-12-07','Đã duyệt','Đã rà 3 sản phẩm'],
+ ['Quảng cáo','Ghi nhận chi phí và đơn TikTok Ads','2026-12-09','Chờ duyệt','Đã nộp báo cáo mẫu'],
+ ['Sales & CSKH','Tổng hợp thắc mắc về cách pha','2026-12-09','Đã duyệt','Đã gom 5 câu hỏi thường gặp'],
+ ['Kho & đóng gói','Kiểm số lượng hộp và gói trà','2026-12-08','Đang làm','']
+].map(([role,title,due,status,result],i)=>({id:String(i+1),role,title,due,status,result,person:people[role],data:{},link:'',review:''}));
+const el=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const statuses=['Chưa bắt đầu','Đang làm','Chờ duyệt','Cần sửa','Đã duyệt'];
+const key='teambrief-demo-v1';
+function restore(){try{return JSON.parse(localStorage.getItem(key))||structuredClone(seed)}catch{return structuredClone(seed)}}
+let tasks=restore(),view='manager';
+const late=t=>t.due<demoDate&&!['Đã duyệt','Chờ duyệt'].includes(t.status);
+const fmt=d=>d.split('-').reverse().slice(0,2).join('/');
+const tag=t=>'<span class="tag '+(t.status==='Đã duyệt'?'good':t.status==='Chờ duyệt'?'wait':t.status==='Cần sửa'?'late':'')+'">'+esc(t.status)+'</span>'+(late(t)?' <span class="tag late">Trễ hạn</span>':'');
+const options=(items)=>items.map(([k,l])=>'<option value="'+esc(k)+'">'+esc(l)+'</option>').join('');
+const listRoles=Object.keys(fields);
+el('role').innerHTML=options([['','Tất cả vai trò'],...listRoles.map(r=>[r,r])]);
+el('status').innerHTML=options([['','Tất cả trạng thái'],...statuses.map(s=>[s,s]),['late','Trễ hạn']]);
+function persons(){const old=el('person').value;el('person').innerHTML=options([['','Tất cả nhân sự'],...[...new Set(tasks.map(t=>t.person))].sort().map(p=>[p,p])]);el('person').value=Array.from(el('person').options).some(o=>o.value===old)?old:''}
+function save(msg){try{localStorage.setItem(key,JSON.stringify(tasks))}catch{msg+=' Trình duyệt không cho lưu lâu dài.'}el('feedback').textContent=msg;render()}
+function selectFilter(role,status){el('role').value=role;el('person').value='';el('status').value=status;render();el('work').scrollIntoView({block:'start',behavior:'smooth'})}
+function render(){
+ persons();const m=view==='manager';el('overview').hidden=!m;el('newTask').hidden=!m;el('manager').setAttribute('aria-pressed',m);el('employee').setAttribute('aria-pressed',!m);
+ el('title').textContent=m?'Tổng quan cho quản lý':'Việc của nhân sự';el('subtitle').textContent=m?'Ai đang làm gì, đã có kết quả nào và việc nào cần xử lý.':'Chọn tên, mở một việc và nộp kết quả theo mẫu riêng của vị trí.';el('workTitle').textContent=m?'Bảng kế hoạch và kết quả':'Danh sách việc của nhân sự';
+ el('cards').innerHTML=[['','Tổng đầu việc',tasks.length],['Đã duyệt','Đã duyệt',tasks.filter(t=>t.status==='Đã duyệt').length],['Chờ duyệt','Chờ duyệt',tasks.filter(t=>t.status==='Chờ duyệt').length],['late','Trễ hạn',tasks.filter(late).length]].map(([s,label,n])=>'<button class="card" type="button" data-status="'+esc(s)+'"><span>'+label+'</span><strong>'+n+'</strong><span>Xem đầu việc</span></button>').join('');
+ el('roles').innerHTML=listRoles.map(r=>{const a=tasks.filter(t=>t.role===r),d=a.filter(t=>t.status==='Đã duyệt').length,w=a.filter(t=>t.status==='Chờ duyệt').length,l=a.filter(late).length,p=a.length?Math.round(d/a.length*100):0;return '<button class="role" type="button" data-role="'+esc(r)+'"><span>'+esc(r)+'</span><span>'+d+'/'+a.length+' đã duyệt</span><small>'+w+' chờ duyệt · '+l+' trễ hạn</small><span class="bar"><i style="width:'+p+'%"></i></span></button>'}).join('');
+ const r=el('role').value,p=el('person').value,s=el('status').value;
+ const out=tasks.filter(t=>(!r||t.role===r)&&(!p||t.person===p)&&(!s||(s==='late'?late(t):t.status===s)));
+ el('rows').innerHTML=out.length?out.map(t=>'<tr><td><button type="button" data-task="'+esc(t.id)+'">'+esc(t.title)+'</button></td><td>'+esc(t.person)+' · '+esc(t.role)+'</td><td>'+fmt(t.due)+'</td><td>'+tag(t)+'</td><td>'+esc(t.result||'Chưa nộp')+'</td></tr>').join(''):'<tr><td colspan="5" class="empty">Không có việc khớp bộ lọc.</td></tr>';el('count').textContent=out.length+' / '+tasks.length+' việc · Mốc thời gian demo: 09/12/2026';
+}
+function openTask(t){el('dtitle').textContent=t.title;el('dmeta').textContent=t.person+' · '+t.role+' · Hạn '+fmt(t.due);const link=/^https?:\/\//i.test(t.link)?'<p><a target="_blank" rel="noopener noreferrer" href="'+esc(t.link)+'">Mở link kết quả đã nộp</a></p>':'';
+const detail='<div class="panel form-data">'+tag(t)+'<p>'+esc(t.result||'Chưa nộp kết quả')+'</p>'+Object.entries(t.data).map(([k,v])=>'<p><strong>'+esc(k)+':</strong> '+esc(v)+'</p>').join('')+link+(t.review?'<p><strong>Phản hồi duyệt:</strong> '+esc(t.review)+'</p>':'')+'</div>';
+if(view==='manager'){
+ el('dbody').innerHTML=detail+(t.status==='Chờ duyệt'?'<form id="review"><label>Phản hồi<textarea name="note"></textarea></label><div class="actions"><button class="primary" name="decision" value="Đã duyệt">Duyệt kết quả</button><button name="decision" value="Cần sửa">Yêu cầu sửa</button></div></form>':'<p class="foot sub">Chuyển sang góc nhìn nhân sự để thử nộp kết quả.</p>');
+ const f=el('review');if(f)f.onsubmit=e=>{e.preventDefault();const note=f.note.value.trim();if(e.submitter.value==='Cần sửa'&&!note){f.note.setCustomValidity('Nhập rõ chỗ cần sửa.');f.note.reportValidity();f.note.oninput=()=>f.note.setCustomValidity('');return}t.status=e.submitter.value;t.review=note;el('dialog').close();save('Đã cập nhật: '+t.title)};
+}else{
+ el('dbody').innerHTML=detail+(t.status==='Đã duyệt'?'<p class="foot sub">Việc này đã duyệt.</p>':'<form id="submitWork">'+fields[t.role].map((f,i)=>'<label>'+esc(f)+'<input name="f'+i+'" maxlength="180" '+(i===0?'required':'')+' value="'+esc(t.data[f])+'"></label>').join('')+'<label>Link file hoặc tài liệu (nếu có)<input name="link" type="url" placeholder="https://…" value="'+esc(t.link)+'"></label><label>Tóm tắt kết quả<textarea name="result" maxlength="300" required>'+esc(t.result)+'</textarea></label><div class="actions"><button class="primary">Nộp để duyệt</button></div></form>');
+ const f=el('submitWork');if(f)f.onsubmit=e=>{e.preventDefault();const data=new FormData(f),l=String(data.get('link')).trim();if(l&&!/^https?:\/\//i.test(l)){f.link.setCustomValidity('Dùng link http hoặc https.');f.link.reportValidity();f.link.oninput=()=>f.link.setCustomValidity('');return} const result=String(data.get('result')).trim(),first=String(data.get('f0')).trim();if(!result||!first)return;t.data=Object.fromEntries(fields[t.role].map((k,i)=>[k,String(data.get('f'+i)).trim()]).filter(a=>a[1]));t.link=l;t.result=result;t.status='Chờ duyệt';el('dialog').close();save('Đã nộp chờ duyệt: '+t.title)};
+}el('dialog').showModal()}
+el('newTask').onclick=()=>{el('dtitle').textContent='Giao việc mẫu';el('dmeta').textContent='Chọn vai trò để tự gắn mẫu báo cáo tương ứng.';el('dbody').innerHTML='<form id="assign"><label>Tên đầu việc<input name="title" required maxlength="100"></label><label>Vai trò<select name="role">'+options(listRoles.map(r=>[r,r]))+'</select></label><label>Người phụ trách<input name="person" value="Lan" required maxlength="40"></label><label>Hạn nộp<input name="due" type="date" value="2026-12-10" required></label><div class="actions"><button class="primary">Tạo đầu việc</button></div></form>';const f=el('assign');f.elements.role.onchange=()=>f.elements.person.value=people[f.elements.role.value];f.onsubmit=e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f));if(!d.title.trim()||!d.person.trim())return;tasks.push({...d,title:d.title.trim(),person:d.person.trim(),id:String(Date.now()),status:'Chưa bắt đầu',result:'',data:{},link:'',review:''});el('dialog').close();save('Đã giao việc: '+d.title);selectFilter('','')};el('dialog').showModal()};
+el('manager').onclick=()=>{view='manager';render()};el('employee').onclick=()=>{view='employee';render()};el('cards').onclick=e=>{const b=e.target.closest('[data-status]');if(b)selectFilter('',b.dataset.status)};el('roles').onclick=e=>{const b=e.target.closest('[data-role]');if(b)selectFilter(b.dataset.role,'')};el('rows').onclick=e=>{const b=e.target.closest('[data-task]');if(b)openTask(tasks.find(t=>t.id===b.dataset.task))};['role','person','status'].forEach(i=>el(i).onchange=render);el('clear').onclick=()=>selectFilter('','');el('reset').onclick=()=>{if(confirm('Xóa các thay đổi thử trên trình duyệt này?')){tasks=structuredClone(seed);selectFilter('','');save('Đã khôi phục dữ liệu mẫu.')}};render();
+</script></html>
