@@ -4,12 +4,15 @@
  .kpi-wrap{margin:20px 0}.kpi-wrap h2{margin-bottom:4px}.kpi-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:12px}.kpi{padding:14px;min-width:0;border-top:3px solid #29a78e;text-align:left;display:grid;gap:6px}.kpi h3{font-size:15px;color:#27555a}.kpi b{font-size:clamp(24px,4vw,38px);line-height:1}.kpi small{font-size:13px;font-weight:550;color:#405b61}.kpi .unit{font-size:14px;margin-left:5px}.kpi-help{margin-top:7px}.kpi-detail{font-weight:750;color:#0e6c5e}.kpi-note{margin-top:4px}.section-title{margin-top:24px}@media(max-width:960px){.kpi-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .daily-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.daily-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}.daily-tile{border:1px solid #d8e3e5;border-radius:11px;padding:12px;background:#f8fbfb}.daily-tile dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin:12px 0 0}.daily-tile dt,.daily-tile dd{margin:0}.daily-tile dd{font-weight:750;text-align:right;white-space:nowrap}.daily-tile dt{color:#38565d}.daily-tile button{margin-top:12px}.daily-form label small{font-weight:400;color:#405b61}@media(max-width:850px){.daily-grid{grid-template-columns:1fr}} 
+
+:root{--ink:#122d36;--muted:#455f68;--mint:#086954;--paper:#fff;--line:#d7e2e7}body{background:#f1f5f7;color:var(--ink)}header{background:#0f252d}main{max-width:1220px}.heading{padding:12px 0 4px}.nav{border-bottom:1px solid #d0dce0;padding-bottom:10px}.nav button{border-radius:99px}.notice.demo{background:#e6eef2;border-left:3px solid #7394a2}.fin{background:#132f38;color:white;border:1px solid #2b4851;border-radius:20px;padding:clamp(14px,3vw,26px)}.fin h2{font-size:clamp(24px,4vw,34px);letter-spacing:-.035em}.fin .eyebrow{color:#9de2d0}.fin p{color:#d7e9ed}.fin .daily-head label{font-size:14px;color:#e4f1f4}.fin .daily-head input{background:#ecf7f7}.money-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}.money-card{background:#fff;color:var(--ink);border:1px solid #e0e9eb;border-radius:13px;padding:14px;min-width:0}.money-card:nth-child(1){background:#e3faf1}.money-card .label{font-weight:700;color:#264f55;font-size:14px}.money-card strong{display:block;font-size:clamp(21px,2.6vw,34px);letter-spacing:-.055em;margin:6px 0;font-variant-numeric:tabular-nums;line-height:1.13;overflow-wrap:anywhere}.money-card strong.no-value{font-size:18px;letter-spacing:-.03em}.money-card small{color:#435c63;font-size:13px;display:block}.month-detail{margin-top:12px;color:var(--ink);background:#fff;border:1px solid #d3e0e5;border-radius:14px;padding:12px 14px}.month-detail summary{cursor:pointer;font-weight:700;color:#11695d}.month-detail p{color:var(--muted);margin:8px 0}.month-detail table{min-width:430px}.month-detail tfoot th{background:#e5f4f0}.month-detail td:not(:first-child),.month-detail th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}.js-muted{color:#546c75}.daily-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.daily-tile{background:#f8fbfc;border-radius:13px}.daily-tile h3{border-bottom:1px solid #dbe7ea;padding-bottom:8px}.kpi-wrap{background:#fff;border:1px solid var(--line);border-radius:17px;padding:16px}.kpi-grid{gap:8px}.kpi{background:#f7fbfa}.kpi .unit::before{content:" "}.kpi .unit{margin:0}.panel{border-radius:17px}.table table{font-size:15px}@media(max-width:1020px){.daily-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.money-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.daily-head input{max-width:100%}}@media(max-width:430px){.daily-grid{grid-template-columns:1fr}.money-card{padding:10px}.money-card strong.no-value{font-size:15px}}
 </style>
-<header><div><b class="brand">TeamBrief</b><small>V1.2 · Dữ liệu mẫu</small></div><span>TikTok Shop</span></header>
-<main><div class="heading"><div><div class="eyebrow">VẬN HÀNH TIKTOK SHOP · 07–13/12/2026</div><h1 id="title">Tổng quan cho quản lý</h1><p class="sub" id="subtitle">Ai đang làm gì, đã có kết quả nào và việc nào cần xử lý.</p></div><button id="newTask" class="primary" type="button">Giao việc mẫu</button></div>
+<header><div><b class="brand">TeamBrief</b><small>V1.3 · Dữ liệu mẫu</small></div><span>TikTok Shop</span></header>
+<main><div class="heading"><div><div class="eyebrow">VẬN HÀNH TIKTOK SHOP · 07–13/12/2026</div><h1 id="title">Tổng quan cho quản lý</h1><p class="sub" id="subtitle">Doanh số, chi phí và kết quả làm việc trong một trang.</p></div><button id="newTask" class="primary" type="button">Giao việc mẫu</button></div>
 <p class="notice demo">Bản xem thử: số liệu mô phỏng, thay đổi chỉ lưu trên trình duyệt này. Không nhập dữ liệu nhân sự thật.</p>
 <nav class="nav" aria-label="Chế độ xem"><button id="manager" type="button" aria-pressed="true">Góc nhìn quản lý</button><button id="employee" type="button" aria-pressed="false">Góc nhìn nhân sự</button></nav>
-<section class="panel" id="daily"><div class="daily-head"><div><div class="eyebrow">TIKTOK SHOP · THEO NGÀY</div><h2 id="daily-title">Kết quả Ads, Sales và Kho</h2></div><label style="margin-top:0">Ngày báo cáo<input type="date" id="daily-date" value="2026-12-09"></label></div><p id="daily-lead" class="sub"></p><div class="daily-grid" id="daily-grid"></div><p class="foot sub">Không cộng đơn Ads, đơn Sales và đơn Kho với nhau. Đây là các bước của cùng quy trình. Tồn kho là số chốt cuối ngày, không cộng dồn qua các ngày.</p></section><div id="overview"><section class="kpi-wrap" aria-labelledby="outputTitle"><div class="eyebrow">KẾT QUẢ TRONG TUẦN</div><h2 id="outputTitle">Sản lượng theo bộ phận</h2><p class="sub">Số lớn là sản lượng đã duyệt. Số chờ duyệt hiển thị riêng, chưa tính vào kết quả.</p><div class="kpi-grid" id="output"></div><p class="demo sub kpi-help">Video quay, video sẵn sàng đăng và video đã đăng là các mốc của cùng quy trình, không cộng với nhau. KOC tính số đã chốt, không tính số đã liên hệ.</p></section><h2 class="section-title">Tiến độ và việc cần xử lý</h2><section id="cards" class="cards" aria-label="Tóm tắt tiến độ"></section><section class="panel"><h2>Tiến độ theo vai trò</h2><p class="sub">Bấm một vai trò để xem việc và kết quả của từng người.</p><div class="roles" id="roles"></div></section></div>
+<section class="fin" id="fin" aria-labelledby="fin-title"><div class="daily-head"><div><div class="eyebrow">TỔNG QUAN KINH DOANH · VND</div><h2 id="fin-title">Doanh số & chi phí Ads</h2></div><label style="margin:0">Tháng tổng hợp<input id="fin-month" type="month" value="2026-12"></label></div><p class="demo">Doanh số lấy từ báo cáo Vận hành Shop. Tiền Ads lấy từ báo cáo Quảng cáo. Chưa có báo cáo không tính là 0đ.</p><div id="money-grid" class="money-grid"></div><details class="month-detail"><summary>Xem bảng doanh số và tiền Ads từng ngày trong tháng</summary><p id="month-note" class="demo"></p><div class="table"><table><thead><tr><th>Ngày</th><th>Doanh số shop</th><th>Chi phí Ads</th></tr></thead><tbody id="money-rows"></tbody><tfoot id="money-total"></tfoot></table></div></details></section>
+<section class="panel" id="daily"><div class="daily-head"><div><div class="eyebrow">TIKTOK SHOP · THEO NGÀY</div><h2 id="daily-title">Kết quả vận hành theo ngày</h2></div><label style="margin-top:0">Ngày báo cáo<input type="date" id="daily-date" value="2026-12-09"></label></div><p id="daily-lead" class="sub"></p><div class="daily-grid" id="daily-grid"></div><p class="foot sub">Không cộng đơn Ads, đơn Sales và đơn Kho với nhau. Đây là các bước của cùng quy trình. Tồn kho là số chốt cuối ngày, không cộng dồn qua các ngày.</p></section><div id="overview"><section class="kpi-wrap" aria-labelledby="outputTitle"><div class="eyebrow">KẾT QUẢ TRONG TUẦN</div><h2 id="outputTitle">Sản lượng theo bộ phận</h2><p class="sub">Số lớn là sản lượng đã duyệt. Số chờ duyệt hiển thị riêng, chưa tính vào kết quả.</p><div class="kpi-grid" id="output"></div><p class="demo sub kpi-help">Video quay, video sẵn sàng đăng và video đã đăng là các mốc của cùng quy trình, không cộng với nhau. KOC tính số đã chốt, không tính số đã liên hệ.</p></section><h2 class="section-title">Tiến độ và việc cần xử lý</h2><section id="cards" class="cards" aria-label="Tóm tắt tiến độ"></section><section class="panel"><h2>Tiến độ theo vai trò</h2><p class="sub">Bấm một vai trò để xem việc và kết quả của từng người.</p><div class="roles" id="roles"></div></section></div>
 <section id="work" class="panel"><h2 id="workTitle">Bảng kế hoạch và kết quả</h2><div class="filters"><select id="role" aria-label="Vai trò"></select><select id="person" aria-label="Người phụ trách"></select><select id="status" aria-label="Trạng thái"></select><button id="clear" type="button">Bỏ lọc</button></div><div class="table"><table><thead><tr><th>Việc cần làm</th><th>Phụ trách</th><th>Hạn</th><th>Trạng thái</th><th>Kết quả</th></tr></thead><tbody id="rows"></tbody></table></div><p class="sub demo" id="count"></p></section>
 <div class="foot"><button id="reset" type="button">Khôi phục dữ liệu mẫu</button></div><p id="feedback" role="status" class="foot"></p></main>
 <dialog id="dialog"><div class="line"><div><h2 id="dtitle"></h2><p id="dmeta" class="sub"></p></div><form method="dialog"><button type="submit" aria-label="Đóng">Đóng</button></form></div><div id="dbody"></div></dialog>
@@ -60,16 +63,21 @@ const el=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const statuses=['Chưa bắt đầu','Đang làm','Chờ duyệt','Cần sửa','Đã duyệt'];
 const key='teambrief-demo-v11';
-const dailyKey='teambrief-daily-v12';
+const dailyKey='teambrief-daily-v13';
 const dailySchema={
+ shop:{title:'Vận hành Shop',fields:[
+  ['revenue','Doanh số shop','đ','Tổng giá trị hàng bán ghi nhận theo báo cáo shop trong ngày, chưa trừ tiền Ads. Dùng một cách ghi nhận nhất quán. Nếu không phát sinh, nhập 0.']
+ ]},
  ads:{title:'Quảng cáo',fields:[
   ['spend','Tiền quảng cáo','đ','Tổng chi tiêu quảng cáo trong ngày.'],
-  ['orders','Đơn ghi nhận từ Ads','đơn','Theo báo cáo Ads, không phải tổng đơn của shop.']
+  ['orders','Đơn ghi nhận từ Ads','đơn','Theo báo cáo Ads, không phải tổng đơn của shop.'],
+  ['attributed','Doanh số ghi nhận từ Ads','đ','Theo báo cáo Ads; chỉ để đối chiếu và không cộng vào doanh số shop.']
  ]},
  sales:{title:'Sales',fields:[
   ['customers','Khách đã tư vấn','khách','Đếm khách khác nhau được tư vấn.'],
   ['messages','Tin nhắn xử lý','tin','Tổng lượt tin nhắn xử lý, không phải số khách.'],
-  ['closed','Khách chốt mua','khách','Đếm khách khác nhau đã chốt.']
+  ['closed','Khách chốt mua','khách','Đếm khách khác nhau đã chốt.'],
+  ['salesvalue','Giá trị đơn Sales chốt','đ','Tổng giá trị đơn Sales chốt trong ngày; không cộng vào doanh số shop.']
  ]},
  stock:{title:'Kho',fields:[
   ['sold','Sản phẩm bán được','SP','Số lượng sản phẩm đã bán ghi nhận trong ngày, không phải số đơn.'],
@@ -80,28 +88,59 @@ const dailySchema={
  ]}
 };
 const seedDaily={
- '2026-12-08':{ads:{spend:320000,orders:11},sales:{customers:21,messages:54,closed:13},stock:{sold:16,packed:17,shipped:12,returned:1,balance:138}},
- '2026-12-09':{ads:{spend:450000,orders:14},sales:{customers:26,messages:68,closed:17},stock:{sold:22,packed:24,shipped:18,returned:2,balance:116}}
+ '2026-12-07':{shop:{revenue:0},ads:{spend:0,orders:0,attributed:0}},
+ '2026-12-08':{shop:{revenue:2450000},ads:{spend:320000,orders:11,attributed:1730000},sales:{customers:21,messages:54,closed:13,salesvalue:1920000},stock:{sold:16,packed:17,shipped:12,returned:1,balance:138}},
+ '2026-12-09':{shop:{revenue:3280000},ads:{spend:450000,orders:14,attributed:2150000},sales:{customers:26,messages:68,closed:17,salesvalue:2640000},stock:{sold:22,packed:24,shipped:18,returned:2,balance:116}}
 };
 let daily;
 try{daily=JSON.parse(localStorage.getItem(dailyKey))||structuredClone(seedDaily)}catch{daily=structuredClone(seedDaily)}
 const vn=new Intl.NumberFormat('vi-VN');
+const money=n=>typeof n==='number'?vn.format(n)+' đ':'Chưa có số liệu';
+function finRender(){
+ const isManager=view==='manager';el('fin').hidden=!isManager;
+ if(!isManager)return;
+ const date=el('daily-date').value, month=el('fin-month').value;
+ const d=daily[date]||{};
+ const entries=Object.keys(daily).filter(k=>k.startsWith(month+'-')).sort();
+ const calc=(group,field)=>{
+   const nums=entries.map(k=>daily[k]?.[group]?.[field]).filter(n=>typeof n==='number');
+   return {total:nums.length?nums.reduce((a,b)=>a+b,0):undefined,count:nums.length};
+ };
+ const r=calc('shop','revenue'),a=calc('ads','spend');
+ const labelDate=date?date.split('-').reverse().join('/'):'Chưa chọn ngày';
+ const labelMonth=month?month.split('-').reverse().join('/'):'Chưa chọn tháng';
+ el('money-grid').innerHTML=[
+  ['Doanh số ngày',d.shop?.revenue,labelDate],
+  ['Chi phí Ads ngày',d.ads?.spend,labelDate],
+  ['Tổng doanh số tháng',r.total,labelMonth+' · '+r.count+' ngày có số liệu'],
+  ['Tổng chi phí Ads tháng',a.total,labelMonth+' · '+a.count+' ngày có số liệu']
+ ].map(([label,num,sub])=>'<div class="money-card"><div class="label">'+esc(label)+'</div><strong'+(num===undefined?' class="no-value"':'')+'>'+money(num)+'</strong><small>'+esc(sub)+'</small></div>').join('');
+ const [y,m]=month.split('-').map(Number),len=y&&m?new Date(Date.UTC(y,m,0)).getUTCDate():0;
+ const cell=n=>'<td'+(n===undefined?' class="js-muted"':'')+'>'+money(n)+'</td>';
+ el('money-rows').innerHTML=Array.from({length:len},(_,i)=>{
+  const day=month+'-'+String(i+1).padStart(2,'0'), x=daily[day]||{};
+  return '<tr><th scope="row">'+fmt(day)+'/'+y+'</th>'+cell(x.shop?.revenue)+cell(x.ads?.spend)+'</tr>';
+ }).join('');
+ el('money-total').innerHTML='<tr><th scope="row">Tổng tháng</th>'+cell(r.total)+cell(a.total)+'</tr>';
+ el('month-note').textContent='Tổng chỉ gồm các ngày đã có báo cáo. Doanh số Ads và giá trị chốt của Sales không cộng vào doanh số Shop.';
+}
+el('fin-month').onchange=finRender;
 function dailyRender(){
  const date=el('daily-date').value, records=daily[date]||{}, isManager=view==='manager';
  el('daily-lead').textContent=isManager?'Giám đốc xem kết quả từng bộ phận. Dấu — nghĩa là chưa có báo cáo, không phải số 0.':'Chọn đúng ngày rồi nộp số liệu cho bộ phận của mình. Mỗi bộ phận có một bản chốt ngày; cập nhật không cộng trùng.';
  el('daily-grid').innerHTML=Object.entries(dailySchema).map(([k,g])=>{
    const r=records[k]||{};
-   return '<article class="daily-tile"><h3>'+esc(g.title)+'</h3><dl>'+g.fields.map(([id,l,u])=>'<dt>'+esc(l)+'</dt><dd>'+(r[id]===undefined?'—':vn.format(r[id])+' '+esc(u))+'</dd>').join('')+'</dl>'+(!isManager&&date?'<button type="button" data-daily="'+esc(k)+'">'+(records[k]?'Cập nhật số liệu':'Nộp báo cáo ngày')+'</button>':'')+'</article>';
+   return '<article class="daily-tile"><h3>'+esc(g.title)+'</h3><dl>'+g.fields.map(([id,l,u])=>'<dt>'+esc(l)+'</dt><dd>'+(u==='đ'?money(r[id]):(r[id]===undefined?'—':vn.format(r[id])+' '+esc(u)))+'</dd>').join('')+'</dl>'+(!isManager&&date?'<button type="button" data-daily="'+esc(k)+'">'+(records[k]?'Cập nhật số liệu':'Nộp báo cáo ngày')+'</button>':'')+'</article>';
  }).join('');
 }
 function dailyOpen(group){
  const date=el('daily-date').value,g=dailySchema[group], r=daily[date]?.[group]||{};if(!date||!g)return;
  el('dtitle').textContent='Báo cáo ngày · '+g.title;el('dmeta').textContent=date.split('-').reverse().join('/')+' · Dữ liệu mẫu';
  el('dbody').innerHTML='<form class="daily-form" id="daily-form">'+g.fields.map(([id,l,u,hint])=>'<label>'+esc(l)+' ('+esc(u)+')<input name="'+esc(id)+'" type="number" required min="0" max="1000000000000" step="1" inputmode="numeric" value="'+esc(r[id])+'"><small>'+esc(hint)+'</small></label>').join('')+'<div class="actions"><button class="primary">Lưu báo cáo ngày</button></div></form>';
- const f=el('daily-form');f.onsubmit=e=>{e.preventDefault();const data=new FormData(f);if(!daily[date])daily[date]={};daily[date][group]=Object.fromEntries(g.fields.map(([id])=>[id,Number(data.get(id))]));let msg='Đã lưu số liệu '+g.title+' ngày '+fmt(date);try{localStorage.setItem(dailyKey,JSON.stringify(daily))}catch{msg+='; trình duyệt không cho lưu lâu dài.'}el('dialog').close();el('feedback').textContent=msg;dailyRender()};
+ const f=el('daily-form');f.onsubmit=e=>{e.preventDefault();const data=new FormData(f);if(!daily[date])daily[date]={};daily[date][group]=Object.fromEntries(g.fields.map(([id])=>[id,Number(data.get(id))]));let msg='Đã lưu số liệu '+g.title+' ngày '+fmt(date);try{localStorage.setItem(dailyKey,JSON.stringify(daily))}catch{msg+='; trình duyệt không cho lưu lâu dài.'}el('dialog').close();el('feedback').textContent=msg;dailyRender();finRender()};
  el('dialog').showModal();
 }
-el('daily-date').onchange=dailyRender;
+el('daily-date').onchange=()=>{const d=el('daily-date').value;if(d)el('fin-month').value=d.slice(0,7);dailyRender();finRender()};
 el('daily-grid').onclick=e=>{const b=e.target.closest('[data-daily]');if(b)dailyOpen(b.dataset.daily)};
 
 function restore(){try{return JSON.parse(localStorage.getItem(key))||structuredClone(seed)}catch{return structuredClone(seed)}}
@@ -117,8 +156,8 @@ function persons(){const old=el('person').value;el('person').innerHTML=options([
 function save(msg){try{localStorage.setItem(key,JSON.stringify(tasks))}catch{msg+=' Trình duyệt không cho lưu lâu dài.'}el('feedback').textContent=msg;render()}
 function selectFilter(role,status){el('role').value=role;el('person').value='';el('status').value=status;render();el('work').scrollIntoView({block:'start',behavior:'smooth'})}
 function render(){
- persons();dailyRender();const m=view==='manager';el('overview').hidden=!m;el('newTask').hidden=!m;el('manager').setAttribute('aria-pressed',m);el('employee').setAttribute('aria-pressed',!m);
- el('title').textContent=m?'Tổng quan cho quản lý':'Việc của nhân sự';el('subtitle').textContent=m?'Ai đang làm gì, đã có kết quả nào và việc nào cần xử lý.':'Chọn tên, mở một việc và nộp kết quả theo mẫu riêng của vị trí.';el('workTitle').textContent=m?'Bảng kế hoạch và kết quả':'Danh sách việc của nhân sự';
+ persons();dailyRender();finRender();const m=view==='manager';el('overview').hidden=!m;el('newTask').hidden=!m;el('manager').setAttribute('aria-pressed',m);el('employee').setAttribute('aria-pressed',!m);
+ el('title').textContent=m?'Tổng quan cho quản lý':'Việc của nhân sự';el('subtitle').textContent=m?'Doanh số, chi phí và kết quả làm việc trong một trang.':'Chọn tên, mở một việc và nộp kết quả theo mẫu riêng của vị trí.';el('workTitle').textContent=m?'Bảng kế hoạch và kết quả':'Danh sách việc của nhân sự';
  el('output').innerHTML=Object.entries(metrics).map(([role,[,label,unit]])=>{
   const items=tasks.filter(t=>t.role===role);
   const done=items.filter(t=>t.status==='Đã duyệt').reduce((v,t)=>v+units(t),0);
